@@ -13,6 +13,15 @@
  * Use "membership" for the SD / membership number. Set `schemeChoice` only when
  * England & Wales, Scotland and Northern Ireland have different mailboxes.
  * Nothing in this file is fetched from a server.
+ *
+ * Mailboxes: England & Wales uses the member address on
+ * https://mynhspension.nhsbsa.nhs.uk/contacts/
+ * Scotland (NHSP03 only) uses the pension savings statement address on
+ * https://pensions.gov.scot/pensions-taxation/annual-allowance/annual-allowance-bulk-request-pension-savings-statements
+ * Northern Ireland (NHSP03 only) uses the annual allowance address on
+ * https://hscpensions.hscni.net/hsc-pension-scheme/hsc-pension-members-section/annual-allowance-lifetime-allowance-2/annual-allowance/
+ * The HMRC remedy mailbox is MediFintech internal expertise. The consent
+ * wording points at HMRC’s email protocol, CC/FS72.
  */
 
 export const TAX_YEARS = ["21/22", "22/23", "23/24", "24/25", "25/26", "26/27"];

@@ -39,7 +39,14 @@ Refreshing or closing the page also clears the details. A draft, a download or t
 | NHSP06 | Scheme pays extract | NHS Pensions |
 | HMRC | McCloud remedy extract | HMRC Public Service Pensions Remedy team |
 
-Recipients are the ones published on the previous Goldstone document page. Do not invent an administrator address.
+Recipient mailboxes are the administrators’ own published addresses, except the HMRC remedy mailbox, which is MediFintech internal expertise. Do not invent an administrator address.
+
+| Request | Mailbox | Source |
+| --- | --- | --- |
+| NHSP01, NHSP02, NHSP04, NHSP05, NHSP06, and NHSP03 for England & Wales | nhsbsa.pensionsmember@nhsbsa.nhs.uk | [NHS Pensions member contacts](https://mynhspension.nhsbsa.nhs.uk/contacts/) |
+| NHSP03 for Scotland | SPPA-AAEnquiries@gov.scot | [SPPA — request a pension savings statement](https://pensions.gov.scot/pensions-taxation/annual-allowance/annual-allowance-bulk-request-pension-savings-statements) |
+| NHSP03 for Northern Ireland | AAQueries@hscni.net | [HSC Pension Service — annual allowance](https://hscpensions.hscni.net/hsc-pension-scheme/hsc-pension-members-section/annual-allowance-lifetime-allowance-2/annual-allowance/) |
+| HMRC McCloud remedy extract | psprinforequests@hmrc.gov.uk | MediFintech internal expertise. The draft asks the member to accept [HMRC’s email protocol (CC/FS72)](https://www.gov.uk/government/publications/corresponding-with-hmrc-by-email-ccfs72/corresponding-with-hmrc-by-email). |
 
 ## Run it locally
 
